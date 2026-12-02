@@ -56,9 +56,9 @@ int main() {
 
 
 	cpu.PC = 0x100;
-	uint8_t opcode = mem.data[cpu.PC];
+	//uint8_t opcode = mem.data[cpu.PC];
 	//printf("PC: %04X | Opcode: %02X\n", cpu.PC, opcode);
-	cpu.PC++;
+	//cpu.PC++;
 
 	/*
 	if (opcode == 0x06) {
@@ -67,8 +67,8 @@ int main() {
 	}
 	*/
 
-	printf("Register B %02X\n", cpu.B);
-	printf("Opcode: %02X \n", opcode);
+	//printf("Register B %02X\n", cpu.B);
+	//printf("Opcode: %02X \n", opcode);
 
 	
 	//dnw
@@ -88,7 +88,7 @@ int main() {
 	*/
 
 
-
+	execute_instruction();
 	
 	return 0;
 }
